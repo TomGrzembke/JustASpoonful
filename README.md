@@ -2,7 +2,7 @@
 
 A Calming hidden object experience about the Spoon Theory. 
 - Created in Unity Engine. 
-- Programming in this Project was done entirely by me.
+- Programming in this Project was done entirely by Tommy Grzembke.
 - Task: Create a 2D point-and-click experience.
 
 <img width="185" height="177" alt="SealIcon" src="https://github.com/user-attachments/assets/c7afde30-b986-45b7-8bee-add98be2d630" />
